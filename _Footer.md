@@ -1,0 +1,1 @@
+[❤️](https://emojipedia.org/red-heart/) from Perth, WA
